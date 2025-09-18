@@ -1,0 +1,73 @@
+.container{
+    display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+height: 100vh;
+}
+
+@font-face {
+    font-family: 'under-1';
+    src: url(../font/MonsterFriendFore.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+    h1{
+        font-size: 75px;
+        color: white;
+        font-family: 'under-1';
+        width: 500px
+    }
+
+
+html{
+    cursor: url('../img/download.png') 100 50, auto;
+}
+
+body{
+    background-image: url('../img/bg.jfif');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: black;
+}
+
+.mosquito1{
+    width: 100px;
+    height: 100px;
+}
+.mosquito2{
+    width: 130px;
+    height: 130px;
+}
+.mosquito3{
+    width: 170px;
+    height: 170px;
+}
+.ladoA{
+    transform: scaleX(-1);
+}
+.ladoB{
+    transform: scaleX(1);
+}
+.painel{
+    position: absolute;
+    width: 190px;
+    padding: 10px;
+    left: 0px;
+    bottom: 0px;
+    border-top: solid #fff;
+    background-color: #fff;
+    opacity: 0.7;
+}
+
+.vida{
+    float: left;
+}
+.cronometro{
+    float: left;
+    font-size: 20px;
+    font-weight: bold;
+}
